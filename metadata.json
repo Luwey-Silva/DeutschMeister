@@ -1,0 +1,7 @@
+{
+  "name": "DeutschMeister - Intelligente Textkorrektur",
+  "description": "Eine KI-gestützte App zur Korrektur von handschriftlichen und getippten deutschen Texten mit tiefgehenden Erklärungen und personalisierten Übungen.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
